@@ -1,0 +1,421 @@
+comparables_id,comparables_city,comparables_propertyType,comparables_bathrooms,comparables_bedrooms,comparables_squareFootage,comparables_lotSize,comparables_yearBuilt,comparables_price,comparables_status,comparables_daysOnMarket
+"108-W-2nd-St,-Apt-508,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,910.0,19159.0,1910.0,549000,0,138
+"121-S-Hope-St,-Apt-202,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1253.0,67079.0,1980.0,625000,0,57
+"312-W-5th-St,-Apt-825,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,750.0,27286.0,1923.0,499000,0,278
+"312-W-5th-St,-Unit-4M,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,970.0,27295.0,2005.0,449000,0,163
+"312-W-5th-St,-Apt-323,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,980.0,27286.0,1923.0,569000,0,142
+"800-W-1st-St,-Apt-508,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1172.0,106160.0,1968.0,699000,1,25
+"800-W-1st-St,-Apt-910,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1234.0,106193.0,1968.0,699000,1,54
+"420-S-San-Pedro-St,-Apt-102,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.5,2.0,1920.0,76413.0,1922.0,760000,0,49
+"108-W-2nd-St,-Apt-915,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,,730.0,19158.0,1910.0,549000,0,157
+"108-W-2nd-St,-Apt-906,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,,1200.0,19159.0,1910.0,725000,0,10
+"108-W-2nd-St,-Apt-713,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,,1050.0,19153.0,1910.0,575000,1,17
+"257-S-Spring-St,-Apt-2B,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,,700.0,,1899.0,425000,1,54
+"400-S-Broadway,-Apt-1909,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,,416.0,,2021.0,559000,1,217
+"400-S-Broadway,-Apt-1802,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,,411.0,,2021.0,529000,1,218
+"400-S-Broadway,-Apt-1213,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,,411.0,36290.0,2021.0,465000,0,32
+"416-S-Spring-St,-Apt-710,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,,780.0,10337.0,1914.0,439000,1,20
+"400-S-Broadway,-Apt-1402,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,,,,,498000,1,314
+"400-400-S-Broadway,-Unit-819,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,,424.0,36291.0,,498000,1,106
+"460-S-Spring-St,-Apt-1104,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,,470.0,30797.0,1912.0,419000,1,77
+"100-S-Alameda-St,-Unit-171,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,,519.0,138055.0,2005.0,360000,0,19
+"108-W-2nd-St,-Apt-907,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1250.0,19159.0,1910.0,725000,0,14
+"121-S-Hope-St,-Apt-202,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1253.0,67079.0,1980.0,625000,1,57
+"849-S-Broadway,-Apt-410,-Los-Angeles,-CA-90014",Los Angeles,Condo,1.0,2.0,1200.0,22851.0,1930.0,885000,0,36
+"100-S-Alameda-St,-Unit-140,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1042.0,138055.0,2005.0,628000,0,11
+"939-S-Broadway,-Apt-1007,-Los-Angeles,-CA-90015",Los Angeles,Condo,1.0,2.0,1130.0,15498.0,1924.0,780000,0,212
+"1100-Wilshire-Blvd,-Apt-1811,-Los-Angeles,-CA-90017",Los Angeles,Condo,1.0,2.0,1140.0,27106.0,1986.0,725000,0,13
+"312-W-5th-St,-Apt-323,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,980.0,27286.0,1923.0,569000,0,158
+"108-W-2nd-St,-Apt-508,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,910.0,19159.0,1910.0,549000,1,148
+"312-W-5th-St,-Unit-4M,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,970.0,27295.0,2005.0,449000,0,179
+"315-E-8th-St,-Apt-302,-Los-Angeles,-CA-90014",Los Angeles,Condo,1.0,2.0,1010.0,7341.0,1925.0,575000,0,110
+"315-E-8th-St,-Apt-602,-Los-Angeles,-CA-90014",Los Angeles,Condo,1.0,2.0,1010.0,7341.0,1925.0,580000,0,21
+"108-W-2nd-St,-Apt-906,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,,1200.0,19159.0,1910.0,725000,0,26
+"939-S-Broadway,-Apt-308,-Los-Angeles,-CA-90015",Los Angeles,Condo,1.0,2.0,940.0,15498.0,1924.0,635000,0,34
+"215-S-Santa-Fe-Ave,-Apt-4,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,,1217.0,24111.0,1907.0,749000,0,71
+"312-W-5th-St,-Apt-825,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,750.0,27286.0,1923.0,499000,0,294
+"629-Traction-Ave,-Apt-621,-Los-Angeles,-CA-90013",Los Angeles,Condo,2.0,2.0,1210.0,91271.0,2007.0,875000,1,37
+"121-S-Hope-St,-Apt-423,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1227.0,67209.0,1980.0,622500,0,97
+"880-W-1st-St,-Apt-211,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1217.0,123931.0,1982.0,569999,0,184
+"800-W-1st-St,-Apt-1210,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1234.0,106162.0,1968.0,728000,0,75
+"825-E-4th-St,-Apt-506,-Los-Angeles,-CA-90013",Los Angeles,Condo,2.0,2.0,1246.0,43183.0,1923.0,825000,0,94
+"801-S-Grand-Ave,-Apt-1412,-Los-Angeles,-CA-90017",Los Angeles,Condo,2.0,2.0,1200.0,58984.0,1985.0,775000,0,41
+"629-Traction-Ave,-Apt-514,-Los-Angeles,-CA-90013",Los Angeles,Condo,2.0,2.0,1280.0,91271.0,2007.0,905000,0,34
+"630-W-6th-St,-Apt-505,-Los-Angeles,-CA-90017",Los Angeles,Condo,2.0,2.0,1252.0,,1962.0,635000,0,345
+"801-S-Grand-Ave,-Apt-1608,-Los-Angeles,-CA-90017",Los Angeles,Condo,2.0,2.0,1220.0,59002.0,1985.0,679000,0,366
+"645-W-9th-St,-Apt-740,-Los-Angeles,-CA-90015",Los Angeles,Condo,2.0,2.0,1190.0,74742.0,2006.0,768000,0,44
+"108-W-2nd-St,-Apt-907,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1250.0,19159.0,1910.0,725000,0,14
+"121-S-Hope-St,-Apt-202,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1253.0,67079.0,1980.0,625000,1,57
+"849-S-Broadway,-Apt-410,-Los-Angeles,-CA-90014",Los Angeles,Condo,1.0,2.0,1200.0,22851.0,1930.0,885000,0,36
+"939-S-Broadway,-Apt-306,-Los-Angeles,-CA-90015",Los Angeles,Condo,1.0,2.0,1254.0,15498.0,1924.0,694000,1,71
+"939-S-Broadway,-Apt-906,-Los-Angeles,-CA-90015",Los Angeles,Condo,1.0,2.0,1254.0,15498.0,1924.0,825000,1,156
+"100-S-Alameda-St,-Unit-140,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1042.0,138055.0,2005.0,628000,0,11
+"939-S-Broadway,-Apt-1007,-Los-Angeles,-CA-90015",Los Angeles,Condo,1.0,2.0,1130.0,15498.0,1924.0,780000,0,212
+"939-S-Broadway,-Apt-207,-Los-Angeles,-CA-90015",Los Angeles,Condo,1.0,2.0,1100.0,15498.0,1924.0,589000,1,29
+"312-W-5th-St,-Apt-323,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,980.0,27286.0,1923.0,569000,0,158
+"108-W-2nd-St,-Apt-508,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,910.0,19159.0,1910.0,549000,1,148
+"312-W-5th-St,-Unit-4M,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,970.0,27295.0,2005.0,449000,0,179
+"315-E-8th-St,-Apt-302,-Los-Angeles,-CA-90014",Los Angeles,Condo,1.0,2.0,1010.0,7341.0,1925.0,575000,0,110
+"315-E-8th-St,-Apt-602,-Los-Angeles,-CA-90014",Los Angeles,Condo,1.0,2.0,1010.0,7341.0,1925.0,580000,0,21
+"108-W-2nd-St,-Apt-906,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,,1200.0,19159.0,1910.0,725000,0,26
+"939-S-Broadway,-Apt-308,-Los-Angeles,-CA-90015",Los Angeles,Condo,1.0,2.0,940.0,15498.0,1924.0,635000,0,34
+"215-S-Santa-Fe-Ave,-Apt-4,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,,1217.0,24111.0,1907.0,749000,0,71
+"939-S-Broadway,-Apt-102,-Los-Angeles,-CA-90015",Los Angeles,Condo,1.0,2.0,859.0,15498.0,1924.0,589000,1,58
+"312-W-5th-St,-Apt-825,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,750.0,27286.0,1923.0,499000,0,294
+"629-Traction-Ave,-Apt-621,-Los-Angeles,-CA-90013",Los Angeles,Condo,2.0,2.0,1210.0,91271.0,2007.0,875000,1,37
+"121-S-Hope-St,-Apt-423,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1227.0,67209.0,1980.0,622500,0,97
+"880-W-1st-St,-Apt-211,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1217.0,123931.0,1982.0,569999,0,184
+"800-W-1st-St,-Apt-2105,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1172.0,106193.0,1968.0,799000,1,234
+"800-W-1st-St,-Apt-1405,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1172.0,106193.0,1968.0,750000,1,136
+"800-W-1st-St,-Apt-1210,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1234.0,106162.0,1968.0,728000,0,75
+"800-W-1st-St,-Apt-1310,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1234.0,106193.0,1968.0,699000,1,159
+"108-W-2nd-St,-Apt-907,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1250.0,19159.0,1910.0,725000,0,14
+"121-S-Hope-St,-Apt-202,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1253.0,67079.0,1980.0,625000,1,57
+"100-S-Alameda-St,-Unit-140,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1042.0,138055.0,2005.0,628000,0,11
+"312-W-5th-St,-Apt-323,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,980.0,27286.0,1923.0,569000,0,158
+"108-W-2nd-St,-Apt-508,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,910.0,19159.0,1910.0,549000,1,148
+"312-W-5th-St,-Unit-4M,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,970.0,27295.0,2005.0,449000,0,179
+"315-E-8th-St,-Apt-602,-Los-Angeles,-CA-90014",Los Angeles,Condo,1.0,2.0,1010.0,7341.0,1925.0,580000,0,21
+"315-E-8th-St,-Apt-302,-Los-Angeles,-CA-90014",Los Angeles,Condo,1.0,2.0,1010.0,7341.0,1925.0,575000,0,110
+"108-W-2nd-St,-Apt-906,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,,1200.0,19159.0,1910.0,725000,0,26
+"215-S-Santa-Fe-Ave,-Apt-4,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,,1217.0,24111.0,1907.0,749000,0,71
+"312-W-5th-St,-Apt-825,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,750.0,27286.0,1923.0,499000,0,294
+"629-Traction-Ave,-Apt-621,-Los-Angeles,-CA-90013",Los Angeles,Condo,2.0,2.0,1210.0,91271.0,2007.0,875000,1,37
+"121-S-Hope-St,-Apt-423,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1227.0,67209.0,1980.0,622500,0,97
+"880-W-1st-St,-Apt-211,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1217.0,123931.0,1982.0,569999,0,184
+"800-W-1st-St,-Apt-2105,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1172.0,106193.0,1968.0,799000,1,234
+"800-W-1st-St,-Apt-1405,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1172.0,106193.0,1968.0,750000,1,136
+"800-W-1st-St,-Apt-1210,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1234.0,106162.0,1968.0,728000,0,75
+"800-W-1st-St,-Apt-1310,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1234.0,106193.0,1968.0,699000,1,159
+"629-Traction-Ave,-Apt-239,-Los-Angeles,-CA-90013",Los Angeles,Condo,2.0,2.0,1240.0,91271.0,2007.0,839000,1,135
+"629-Traction-Ave,-Apt-233,-Los-Angeles,-CA-90013",Los Angeles,Condo,2.0,2.0,1240.0,91271.0,2007.0,839000,1,261
+"510-S-Hewitt-St,-Unit-501,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,,1340.0,,1966.0,1120000,1,46
+"416-S-Spring-St,-Apt-509,-Los-Angeles,-CA-90013",Los Angeles,Condo,2.0,2.0,1300.0,10337.0,1914.0,599900,1,90
+"825-E-4th-St,-Apt-506,-Los-Angeles,-CA-90013",Los Angeles,Condo,2.0,2.0,1246.0,43183.0,1923.0,825000,0,94
+"629-Traction-Ave,-Apt-514,-Los-Angeles,-CA-90013",Los Angeles,Condo,2.0,2.0,1280.0,91271.0,2007.0,905000,0,34
+"630-W-6th-St,-Apt-505,-Los-Angeles,-CA-90017",Los Angeles,Condo,2.0,2.0,1252.0,,1962.0,635000,0,345
+"108-W-2nd-St,-Apt-907,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1250.0,19159.0,1910.0,725000,0,14
+"800-W-1st-St,-Apt-508,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1172.0,106160.0,1968.0,699000,1,25
+"800-W-1st-St,-Apt-910,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1234.0,106193.0,1968.0,699000,1,54
+"121-S-Hope-St,-Apt-202,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1253.0,67079.0,1980.0,625000,1,57
+"100-S-Alameda-St,-Unit-140,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,1042.0,138055.0,2005.0,628000,0,11
+"312-W-5th-St,-Apt-323,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,980.0,27286.0,1923.0,569000,0,158
+"108-W-2nd-St,-Apt-508,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,2.0,910.0,19159.0,1910.0,549000,1,148
+"312-W-5th-St,-Unit-4M,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,970.0,27295.0,2005.0,449000,0,179
+"108-W-2nd-St,-Apt-906,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,,1200.0,19159.0,1910.0,725000,0,26
+"108-W-2nd-St,-Apt-713,-Los-Angeles,-CA-90012",Los Angeles,Condo,1.0,,1050.0,19153.0,1910.0,575000,1,17
+"312-W-5th-St,-Apt-825,-Los-Angeles,-CA-90013",Los Angeles,Condo,1.0,2.0,750.0,27286.0,1923.0,499000,0,294
+"629-Traction-Ave,-Apt-621,-Los-Angeles,-CA-90013",Los Angeles,Condo,2.0,2.0,1210.0,91271.0,2007.0,875000,1,37
+"121-S-Hope-St,-Apt-423,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1227.0,67209.0,1980.0,622500,0,97
+"880-W-1st-St,-Apt-211,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1217.0,123931.0,1982.0,569999,0,184
+"800-W-1st-St,-Apt-2105,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1172.0,106193.0,1968.0,799000,1,234
+"800-W-1st-St,-Apt-1405,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1172.0,106193.0,1968.0,750000,1,136
+"800-W-1st-St,-Apt-1210,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1234.0,106162.0,1968.0,728000,0,75
+"800-W-1st-St,-Apt-1310,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1234.0,106193.0,1968.0,699000,1,159
+"800-W-1st-St,-Apt-905,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1172.0,106193.0,1968.0,679000,1,46
+"800-W-1st-St,-Apt-2303,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1234.0,106195.0,1968.0,779000,1,35
+"121-S-Hope-St,-Apt-339,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1161.0,67191.0,1980.0,599999,1,37
+"800-W-1st-St,-Apt-503,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1234.0,106195.0,1968.0,730000,1,50
+"800-W-1st-St,-Apt-1903,-Los-Angeles,-CA-90012",Los Angeles,Condo,2.0,2.0,1234.0,106195.0,1968.0,769000,1,85
+"629-Traction-Ave,-Apt-239,-Los-Angeles,-CA-90013",Los Angeles,Condo,2.0,2.0,1240.0,91271.0,2007.0,839000,1,135
+"629-Traction-Ave,-Apt-233,-Los-Angeles,-CA-90013",Los Angeles,Condo,2.0,2.0,1240.0,91271.0,2007.0,839000,1,261
+"145-Nassau-St,-Apt-10C,-New-York,-NY-10038",New York,Condo,2.0,3.0,1860.0,,1900.0,2250000,0,166
+"20-Pine-St,-Ph-42,-New-York,-NY-10005",New York,Condo,2.0,3.0,1772.0,,1928.0,2095000,0,111
+"93-Worth-St,-Ste-211,-New-York,-NY-10013",New York,Condo,2.0,3.0,1589.0,11368.0,1924.0,2995000,0,20
+"6-Chatham-Sq,-Manhattan,-NY-10038",Manhattan,Single Family,,,19134.0,,1913.0,4000000,0,569
+"160-Chambers-St,-Apt-4,-New-York,-NY-10007",New York,Condo,2.0,3.0,2200.0,,,2200000,0,6
+"30-Park-Pl,-Apt-41E,-New-York,-NY-10007",New York,Condo,2.5,3.0,1794.0,,2016.0,4150000,0,302
+"80-John-St,-Apt-9C,-Manhattan,-NY-10038",Manhattan,Condo,2.0,3.0,1412.0,,1927.0,1500000,0,127
+"143-Reade-St,-Apt-8C,-Manhattan,-NY-10013",Manhattan,Condo,2.5,3.0,1860.0,7600.0,1931.0,4750000,1,23
+"1-Avenue,-of-the-Americas-Apt-3N,-Manhattan,-NY-10013",Manhattan,Condo,2.5,3.0,1880.0,,2019.0,3400000,0,19
+"270-Broadway,-Apt-18C,-Manhattan,-NY-10007",Manhattan,Condo,2.5,3.0,1998.0,,1930.0,4150000,0,7
+"303-Greenwich-St,-Unit-8DE,-Manhattan,-NY-10013",Manhattan,Condo,2.0,3.0,1301.0,,1987.0,2560000,1,36
+"114-Liberty-St,-Apt-2A,-Manhattan,-NY-10006",Manhattan,Condo,2.0,3.0,2467.0,,1913.0,3000000,1,36
+"22-Warren-St,-Apt-6,-New-York,-NY-10007",New York,Condo,2.5,3.0,2053.0,,1915.0,4875000,0,161
+"130-William-St,-Apt-54D,-New-York,-NY-10038",New York,Condo,3.0,3.0,1761.0,,2020.0,3975000,0,175
+"100-Barclay-St,-Apt-15H,-Manhattan,-NY-10007",Manhattan,Condo,3.0,3.0,1779.0,54315.0,1930.0,3099000,0,76
+"130-William-St,-Apt-34E,-New-York,-NY-10038",New York,Condo,3.0,3.0,1852.0,,2020.0,3135000,1,64
+"130-William-St,-Apt-36E,-New-York,-NY-10038",New York,Condo,3.0,3.0,1852.0,,2020.0,3195000,0,7
+"130-William-St,-Apt-41E,-New-York,-NY-10038",New York,Condo,3.0,3.0,1734.0,,2020.0,3530000,0,71
+"140-Nassau-St,-Apt-5B,-New-York,-NY-10038",New York,Single Family,1.0,1.0,1358.0,5950.0,1879.0,1600000,1,107
+"55-Liberty-St,-Units-19-&-20A,-Manhattan,-NY-10005",Manhattan,Condo,2.5,3.0,,,1909.0,2250000,0,43
+"19-Park-Pl,-Unit-10A,-Manhattan,-NY-10007",Manhattan,Condo,3.0,3.0,1587.0,,2015.0,3600000,0,182
+"100-Barclay-St,-Apt-15C,-Manhattan,-NY-10007",Manhattan,Condo,3.0,3.0,1983.0,,1930.0,3790000,0,23
+"49-Chambers-St,-Apt-9A,-Manhattan,-NY-10007",Manhattan,Condo,2.0,2.0,1824.0,,1910.0,3750000,1,15
+"49-Chambers-St,-Apt-11A,-New-York,-NY-10007",New York,Condo,2.0,2.0,1824.0,,1909.0,3795000,0,6
+"324-Pearl-St,-Apt-1G,-Manhattan,-NY-10038",Manhattan,Condo,2.0,2.0,1779.0,,1881.0,1850000,0,51
+"38-Warren-St,-Apt-7C,-New-York,-NY-10007",New York,Single Family,2.0,2.0,1850.0,10000.0,1930.0,3275000,1,61
+"145-Nassau-St,-Apt-10C,-New-York,-NY-10038",New York,Condo,2.0,3.0,1860.0,,1900.0,2250000,0,166
+"93-Worth-St,-Ste-211,-New-York,-NY-10013",New York,Condo,2.0,3.0,1589.0,11368.0,1924.0,2995000,0,20
+"41-Warren-St,-Apt-6,-Manhattan,-NY-10007",Manhattan,Condo,2.0,3.0,2098.0,,1854.0,4950000,1,58
+"100-Reade-St,-Apt-6A,-Manhattan,-NY-10013",Manhattan,Condo,2.0,3.0,1550.0,6076.0,1895.0,2250000,1,116
+"330-Pearl-St,-Unit-4AB,-New-York,-NY-10038",New York,Condo,2.0,3.0,2085.0,,1900.0,2595000,1,72
+"109-Reade-St,-Apt-5,-Manhattan,-NY-10013",Manhattan,Condo,2.0,3.0,1492.0,,1920.0,2350000,1,178
+"160-Chambers-St,-Apt-4,-New-York,-NY-10007",New York,Condo,2.0,3.0,2200.0,,,2200000,0,6
+"30-Park-Pl,-Apt-41E,-New-York,-NY-10007",New York,Condo,2.5,3.0,1794.0,,2016.0,4150000,0,302
+"80-John-St,-Apt-9C,-Manhattan,-NY-10038",Manhattan,Condo,2.0,3.0,1412.0,,1927.0,1500000,0,127
+"143-Reade-St,-Apt-8C,-Manhattan,-NY-10013",Manhattan,Condo,2.5,3.0,1860.0,7600.0,1931.0,4750000,1,23
+"270-Broadway,-Apt-18C,-Manhattan,-NY-10007",Manhattan,Condo,2.5,3.0,1998.0,,1930.0,4150000,0,7
+"303-Greenwich-St,-Unit-8DE,-Manhattan,-NY-10013",Manhattan,Condo,2.0,3.0,1301.0,,1987.0,2560000,1,36
+"22-Warren-St,-Apt-6,-New-York,-NY-10007",New York,Condo,2.5,3.0,2053.0,,1915.0,4875000,0,161
+"130-William-St,-Apt-54D,-New-York,-NY-10038",New York,Condo,3.0,3.0,1761.0,,2020.0,3975000,0,175
+"130-William-St,-Unit-54DCAB,-Manhattan,-NY-10038",Manhattan,Condo,3.0,3.0,1761.0,,2020.0,4480000,1,27
+"130-William-St,---54DCAB,-New-York,-NY-10038",New York,Condo,3.0,3.0,1761.0,,2020.0,4480000,1,101
+"130-William-St,-Apt-54D,-Manhattan,-NY-10038",Manhattan,Condo,3.0,3.0,1761.0,,2020.0,3975000,1,27
+"130-William-St,-Apt-34E,-New-York,-NY-10038",New York,Condo,3.0,3.0,1852.0,,2020.0,3135000,1,64
+"130-William-St,-Apt-36E,-New-York,-NY-10038",New York,Condo,3.0,3.0,1852.0,,2020.0,3195000,0,7
+"130-William-St,---35ECAB,-New-York,-NY-10038",New York,Condo,3.0,3.0,1852.0,,2020.0,3490000,1,101
+"130-William-St,-Unit-35ECAB,-Manhattan,-NY-10038",Manhattan,Condo,3.0,3.0,1852.0,,2020.0,3490000,1,27
+"130-William-St,-Apt-35E,-New-York,-NY-10038",New York,Condo,3.0,3.0,1852.0,,2020.0,3165000,1,101
+"130-William-St,-Apt-35E,-Manhattan,-NY-10038",Manhattan,Condo,3.0,3.0,1852.0,,2020.0,3165000,1,27
+"130-William-St,-Apt-43C,-New-York,-NY-10038",New York,Condo,3.0,3.0,1739.0,,2020.0,3595000,1,101
+"19-Warren-St,-Apt-2E,-New-York,-NY-10007",New York,Single Family,2.0,3.0,1602.0,3812.0,1930.0,2700000,1,90
+"38-Warren-St,-Apt-7C,-New-York,-NY-10007",New York,Single Family,2.0,2.0,1850.0,10000.0,1930.0,3275000,1,61
+"49-Chambers-St,-Apt-15H,-New-York,-NY-10007",New York,Single Family,2.0,2.0,1459.0,18918.0,1910.0,2595000,1,226
+"145-Nassau-St,-Apt-10C,-New-York,-NY-10038",New York,Condo,2.0,3.0,1860.0,,1900.0,2250000,0,166
+"176-Broadway,-Apt-15E,-Manhattan,-NY-10038",Manhattan,Condo,2.0,3.0,2016.0,10125.0,1927.0,2495000,1,185
+"93-Worth-St,-Ste-211,-New-York,-NY-10013",New York,Condo,2.0,3.0,1589.0,11368.0,1924.0,2995000,0,20
+"41-Warren-St,-Apt-6,-Manhattan,-NY-10007",Manhattan,Condo,2.0,3.0,2098.0,,1854.0,4950000,1,58
+"100-Reade-St,-Apt-6A,-Manhattan,-NY-10013",Manhattan,Condo,2.0,3.0,1550.0,6076.0,1895.0,2250000,1,116
+"130-William-St,-Apt-21B,-New-York,-NY-10038",New York,Condo,2.0,3.0,1528.0,,2020.0,2999000,1,147
+"109-Reade-St,-Apt-5,-Manhattan,-NY-10013",Manhattan,Condo,2.0,3.0,1492.0,,1920.0,2350000,1,178
+"30-Park-Pl,-Apt-41E,-New-York,-NY-10007",New York,Condo,2.5,3.0,1794.0,,2016.0,4150000,0,302
+"270-Broadway,-Apt-18C,-Manhattan,-NY-10007",Manhattan,Condo,2.5,3.0,1998.0,,1930.0,4150000,0,7
+"22-Warren-St,-Apt-6,-New-York,-NY-10007",New York,Condo,2.5,3.0,2053.0,,1915.0,4875000,0,161
+"9-Murray-St,-Apt-7NE,-New-York,-NY-10007",New York,Condo,2.5,3.0,2340.0,10100.0,1897.0,3798000,1,15
+"130-William-St,-Apt-54D,-New-York,-NY-10038",New York,Condo,3.0,3.0,1761.0,,2020.0,3975000,0,175
+"130-William-St,-Unit-54DCAB,-Manhattan,-NY-10038",Manhattan,Condo,3.0,3.0,1761.0,,2020.0,4480000,1,27
+"130-William-St,---54DCAB,-New-York,-NY-10038",New York,Condo,3.0,3.0,1761.0,,2020.0,4480000,1,101
+"130-William-St,-Apt-54D,-Manhattan,-NY-10038",Manhattan,Condo,3.0,3.0,1761.0,,2020.0,3975000,1,27
+"130-William-St,-Apt-34E,-New-York,-NY-10038",New York,Condo,3.0,3.0,1852.0,,2020.0,3135000,1,64
+"130-William-St,-Apt-36E,-New-York,-NY-10038",New York,Condo,3.0,3.0,1852.0,,2020.0,3195000,0,7
+"130-William-St,-Unit-35ECAB,-Manhattan,-NY-10038",Manhattan,Condo,3.0,3.0,1852.0,,2020.0,3490000,1,27
+"130-William-St,---35ECAB,-New-York,-NY-10038",New York,Condo,3.0,3.0,1852.0,,2020.0,3490000,1,101
+"130-William-St,-Apt-35E,-New-York,-NY-10038",New York,Condo,3.0,3.0,1852.0,,2020.0,3165000,1,101
+"130-William-St,-Apt-35E,-Manhattan,-NY-10038",Manhattan,Condo,3.0,3.0,1852.0,,2020.0,3165000,1,27
+"130-William-St,-Apt-43C,-New-York,-NY-10038",New York,Condo,3.0,3.0,1739.0,,2020.0,3595000,1,101
+"19-Warren-St,-Apt-2E,-New-York,-NY-10007",New York,Single Family,2.0,3.0,1602.0,3812.0,1930.0,2700000,1,90
+"38-Warren-St,-Apt-2B,-New-York,-NY-10007",New York,Single Family,2.5,3.0,2263.0,10000.0,1930.0,3495000,1,32
+"38-Warren-St,-Apt-7C,-New-York,-NY-10007",New York,Single Family,2.0,2.0,1850.0,10000.0,1930.0,3275000,1,61
+"25-Murray-St,-Apt-3C,-New-York,-NY-10007",New York,Single Family,2.0,2.0,1911.0,13024.0,1930.0,2295000,1,41
+"49-Chambers-St,-Apt-15H,-New-York,-NY-10007",New York,Single Family,2.0,2.0,1459.0,18918.0,1910.0,2595000,1,226
+"140-Nassau-St,-Apt-10B,-New-York,-NY-10038",New York,Single Family,2.0,2.0,1450.0,5950.0,1879.0,2150000,1,211
+"145-Nassau-St,-Apt-10C,-New-York,-NY-10038",New York,Condo,2.0,3.0,1860.0,,1900.0,2250000,0,166
+"146-Church-St,-Apt-4,-New-York,-NY-10007",New York,Condo,2.0,3.0,1842.0,1943.0,2018.0,3200000,1,68
+"8-Warren-St,-Apt-3E,-Manhattan,-NY-10007",Manhattan,Condo,2.0,3.0,2010.0,,1860.0,3195000,1,592
+"41-Warren-St,-Apt-6,-Manhattan,-NY-10007",Manhattan,Condo,2.0,3.0,2098.0,,1854.0,4950000,1,58
+"100-Reade-St,-Apt-6A,-Manhattan,-NY-10013",Manhattan,Condo,2.0,3.0,1550.0,6076.0,1895.0,2250000,1,116
+"109-Reade-St,-Apt-5,-Manhattan,-NY-10013",Manhattan,Condo,2.0,3.0,1492.0,,1920.0,2350000,1,178
+"30-Park-Pl,-Apt-41E,-New-York,-NY-10007",New York,Condo,2.5,3.0,1794.0,,2016.0,4150000,0,302
+"5-Beekman-St,-Unit-27B,-Manhattan,-NY-10038",Manhattan,Condo,2.5,3.0,1809.0,,2015.0,3895000,1,63
+"270-Broadway,-Apt-18C,-Manhattan,-NY-10007",Manhattan,Condo,2.5,3.0,1998.0,,1930.0,4150000,0,7
+"22-Warren-St,-Apt-6,-New-York,-NY-10007",New York,Condo,2.5,3.0,2053.0,,1915.0,4875000,0,161
+"30-Park-Pl,-Apt-72C,-New-York,-NY-10007",New York,Condo,3.0,3.0,1815.0,,2016.0,5995000,1,649
+"9-Murray-St,-Apt-7NE,-New-York,-NY-10007",New York,Condo,2.5,3.0,2340.0,10100.0,1897.0,3798000,1,15
+"130-William-St,---54DCAB,-New-York,-NY-10038",New York,Condo,3.0,3.0,1761.0,,2020.0,4480000,1,101
+"130-William-St,-Unit-54DCAB,-Manhattan,-NY-10038",Manhattan,Condo,3.0,3.0,1761.0,,2020.0,4480000,1,27
+"130-William-St,-Unit-35ECAB,-Manhattan,-NY-10038",Manhattan,Condo,3.0,3.0,1852.0,,2020.0,3490000,1,27
+"130-William-St,---35ECAB,-New-York,-NY-10038",New York,Condo,3.0,3.0,1852.0,,2020.0,3490000,1,101
+"130-William-St,-Apt-35E,-Manhattan,-NY-10038",Manhattan,Condo,3.0,3.0,1852.0,,2020.0,3165000,1,27
+"140-Nassau-St,-Apt-4B,-New-York,-NY-10038",New York,Single Family,1.0,1.0,1400.0,5950.0,1879.0,1395000,1,100
+"2-Park-Pl,-Unit-46A,-New-York,-NY-10007",New York,Condo,2.5,3.0,2425.0,,1913.0,6795000,1,331
+"8-W-Monroe-St,-Unit-P103,-Chicago,-IL-60603",Chicago,Land,,,,96.0,1913.0,28000,0,938
+"8-W-Monroe-St,-Unit-P94,-Chicago,-IL-60603",Chicago,Land,,,,96.0,1913.0,28000,0,938
+"235-W-Van-Buren-St,-Unit-P388T,-Chicago,-IL-60607",Chicago,Land,,,,960.0,2009.0,29000,0,281
+"235-W-Van-Buren-St,-Unit-P389T,-Chicago,-IL-60607",Chicago,Land,,,,960.0,2009.0,34000,0,281
+"235-W-Van-Buren-St,-Unit-P446T,-Chicago,-IL-60607",Chicago,Land,,,,296.0,2009.0,32000,0,247
+"235-W-Van-Buren-St,-Unit-P130,-Chicago,-IL-60607",Chicago,Land,,,,,2009.0,25000,0,106
+"235-W-Van-Buren-St,-Unit-P56,-Chicago,-IL-60607",Chicago,Land,,,,140.0,2009.0,35000,0,144
+"235-W-Van-Buren-St,-Unit-P272T,-Chicago,-IL-60607",Chicago,Land,,,,128.0,,30900,1,3
+"60-E-Monroe-St,-Unit-M1226,-Chicago,-IL-60603",Chicago,Land,,,,129.0,2009.0,35000,0,197
+"60-E-Monroe-St,-Unit-9-40,-Chicago,-IL-60603",Chicago,Land,,,,129.0,2009.0,45000,1,74
+"60-E-Monroe-St,-Unit-12-35,-Chicago,-IL-60603",Chicago,Land,,,,129.0,2009.0,40000,0,141
+"611-S-Wells-St,-Unit-P231,-Chicago,-IL-60607",Chicago,Land,,,,144.0,2008.0,35000,0,47
+"611-S-Wells-St,-Unit-P91,-Chicago,-IL-60607",Chicago,Land,,,,128.0,,22500,0,50
+"212-W-Washington-St,-Unit-P5-28,-Chicago,-IL-60606",Chicago,Land,,,,200.0,1913.0,30000,0,113
+"130-N-Garland-Ct,-Unit-5-95,-Chicago,-IL-60602",Chicago,Land,,,,136.0,2005.0,44000,0,692
+"130-N-Garland-Ct,-Unit-5-53,-Chicago,-IL-60602",Chicago,Land,,,,136.0,2005.0,33000,0,230
+"130-N-Garland-Ct,-Unit-6-25,-Chicago,-IL-60602",Chicago,Land,,,,136.0,2005.0,40000,0,1176
+"130-N-Garland-Ct,-Unit-7-121,-Chicago,-IL-60602",Chicago,Land,,,,136.0,2005.0,28000,0,1834
+"130-N-Garland-Ct,-Unit-P4-27,-Chicago,-IL-60602",Chicago,Land,,,,136.0,2005.0,40000,0,540
+"130-N-Garland-Ct,-Unit-5-93,-Chicago,-IL-60602",Chicago,Land,,,,136.0,,19000,0,21
+"130-N-Garland-Ct,-Unit-P6-27,-Chicago,-IL-60602",Chicago,Land,,,,136.0,2005.0,40000,0,1176
+"200-N-Dearborn-St,-Unit-P61,-Chicago,-IL-60601",Chicago,Land,,,,117.0,,37000,0,43
+"200-N-Dearborn-St,-Unit-P40,-Chicago,-IL-60601",Chicago,Land,,,,117.0,,33000,0,8
+"200-N-Dearborn-St,-Unit-P93,-Chicago,-IL-60601",Chicago,Land,,,,117.0,1989.0,38000,0,187
+"124-W-Polk-St,-Apt-901,-Chicago,-IL-60605",Chicago,Condo,2.5,3.0,2600.0,,1994.0,625000,1,54
+"8-W-Monroe-St,-Unit-P94,-Chicago,-IL-60603",Chicago,Land,,,,96.0,1913.0,28000,0,938
+"8-W-Monroe-St,-Unit-P103,-Chicago,-IL-60603",Chicago,Land,,,,96.0,1913.0,28000,0,938
+"235-W-Van-Buren-St,-Unit-P388T,-Chicago,-IL-60607",Chicago,Land,,,,960.0,2009.0,29000,0,281
+"235-W-Van-Buren-St,-Unit-P446T,-Chicago,-IL-60607",Chicago,Land,,,,296.0,2009.0,32000,0,247
+"235-W-Van-Buren-St,-Unit-P389T,-Chicago,-IL-60607",Chicago,Land,,,,960.0,2009.0,34000,0,281
+"235-W-Van-Buren-St,-Unit-P56,-Chicago,-IL-60607",Chicago,Land,,,,140.0,2009.0,35000,0,144
+"235-W-Van-Buren-St,-Unit-P130,-Chicago,-IL-60607",Chicago,Land,,,,,2009.0,25000,0,106
+"235-W-Van-Buren-St,-Unit-P272T,-Chicago,-IL-60607",Chicago,Land,,,,128.0,,30900,1,3
+"235-W-Van-Buren-St,-Unit-P564,-Chicago,-IL-60607",Chicago,Land,,,,,2009.0,17000,1,490
+"60-E-Monroe-St,-Unit-M1226,-Chicago,-IL-60603",Chicago,Land,,,,129.0,2009.0,35000,0,197
+"60-E-Monroe-St,-Unit-12-35,-Chicago,-IL-60603",Chicago,Land,,,,129.0,2009.0,40000,0,141
+"60-E-Monroe-St,-Unit-9-40,-Chicago,-IL-60603",Chicago,Land,,,,129.0,2009.0,45000,1,74
+"611-S-Wells-St,-Unit-P231,-Chicago,-IL-60607",Chicago,Land,,,,144.0,2008.0,35000,0,47
+"611-S-Wells-St,-Unit-P91,-Chicago,-IL-60607",Chicago,Land,,,,128.0,,22500,0,50
+"212-W-Washington-St,-Unit-P5-28,-Chicago,-IL-60606",Chicago,Land,,,,200.0,1913.0,30000,0,113
+"130-N-Garland-Ct,-Unit-P4-27,-Chicago,-IL-60602",Chicago,Land,,,,136.0,2005.0,40000,0,540
+"130-N-Garland-Ct,-Unit-5-95,-Chicago,-IL-60602",Chicago,Land,,,,136.0,2005.0,44000,0,692
+"130-N-Garland-Ct,-Unit-5-53,-Chicago,-IL-60602",Chicago,Land,,,,136.0,2005.0,33000,0,230
+"130-N-Garland-Ct,-Unit-5-93,-Chicago,-IL-60602",Chicago,Land,,,,136.0,,19000,0,21
+"130-N-Garland-Ct,-Unit-7-121,-Chicago,-IL-60602",Chicago,Land,,,,136.0,2005.0,28000,0,1834
+"130-N-Garland-Ct,-Unit-6-25,-Chicago,-IL-60602",Chicago,Land,,,,136.0,2005.0,40000,0,1176
+"130-N-Garland-Ct,-Unit-P6-27,-Chicago,-IL-60602",Chicago,Land,,,,136.0,2005.0,40000,0,1176
+"130-N-Garland-Ct,-Unit-7-72,-Chicago,-IL-60602",Chicago,Land,,,,136.0,2005.0,25000,1,158
+"640-S-Federal-St,-Apt-507,-Chicago,-IL-60605",Chicago,Condo,1.0,,,,1908.0,149900,1,106
+"212-W-Washington-St,-Apt-1904,-Chicago,-IL-60606",Chicago,Condo,2.0,3.0,1540.0,,1913.0,495000,0,40
+"8-W-Monroe-St,-Unit-P94,-Chicago,-IL-60603",Chicago,Land,,,,96.0,1913.0,28000,0,938
+"8-W-Monroe-St,-Unit-P103,-Chicago,-IL-60603",Chicago,Land,,,,96.0,1913.0,28000,0,938
+"235-W-Van-Buren-St,-Unit-P130,-Chicago,-IL-60607",Chicago,Land,,,,,2009.0,25000,0,106
+"235-W-Van-Buren-St,-Unit-P388T,-Chicago,-IL-60607",Chicago,Land,,,,960.0,2009.0,29000,0,281
+"235-W-Van-Buren-St,-Unit-P389T,-Chicago,-IL-60607",Chicago,Land,,,,960.0,2009.0,34000,0,281
+"235-W-Van-Buren-St,-Unit-P446T,-Chicago,-IL-60607",Chicago,Land,,,,296.0,2009.0,32000,0,247
+"235-W-Van-Buren-St,-Unit-P56,-Chicago,-IL-60607",Chicago,Land,,,,140.0,2009.0,35000,0,144
+"235-W-Van-Buren-St,-Unit-P272T,-Chicago,-IL-60607",Chicago,Land,,,,128.0,,30900,1,3
+"235-W-Van-Buren-St,-Unit-P564,-Chicago,-IL-60607",Chicago,Land,,,,,2009.0,17000,1,490
+"235-W-Van-Buren-St,-Unit-P192,-Chicago,-IL-60607",Chicago,Land,,,,,2009.0,25000,1,17
+"235-W-Van-Buren-St,-Unit-P505,-Chicago,-IL-60607",Chicago,Land,,,,1215.0,2009.0,36990,1,112
+"60-E-Monroe-St,-Unit-9-40,-Chicago,-IL-60603",Chicago,Land,,,,129.0,2009.0,45000,1,74
+"60-E-Monroe-St,-Unit-M1226,-Chicago,-IL-60603",Chicago,Land,,,,129.0,2009.0,35000,0,197
+"60-E-Monroe-St,-Unit-P4-06,-Chicago,-IL-60603",Chicago,Land,,,,72.0,,5500,0,131
+"60-E-Monroe-St,-Unit-12-35,-Chicago,-IL-60603",Chicago,Land,,,,129.0,2009.0,40000,0,141
+"611-S-Wells-St,-Unit-P231,-Chicago,-IL-60607",Chicago,Land,,,,144.0,2008.0,35000,0,47
+"611-S-Wells-St,-Unit-P91,-Chicago,-IL-60607",Chicago,Land,,,,128.0,,22500,0,50
+"212-W-Washington-St,-Unit-P5-28,-Chicago,-IL-60606",Chicago,Land,,,,200.0,1913.0,30000,0,113
+"640-S-Federal-St,-Apt-507,-Chicago,-IL-60605",Chicago,Condo,1.0,,,,1908.0,149900,1,106
+"633-S-Plymouth-Ct,-Apt-707,-Chicago,-IL-60605",Chicago,Condo,1.0,,850.0,,1904.0,185000,0,6
+"740-S-Federal-St,-Apt-1002,-Chicago,-IL-60605",Chicago,Condo,1.0,,659.0,,1910.0,149000,1,82
+"780-S-Federal-St,-Apt-1108,-Chicago,-IL-60605",Chicago,Condo,1.0,,600.0,,,155000,1,133
+"680-S-Federal-St,-Apt-509,-Chicago,-IL-60605",Chicago,Condo,1.0,,505.0,,1910.0,129900,1,64
+"212-W-Washington-St,-Apt-1605,-Chicago,-IL-60606",Chicago,Condo,2.0,2.0,1550.0,,1913.0,489000,0,27
+"60-E-Monroe-St,-Unit-3301,-Chicago,-IL-60603",Chicago,Condo,5.5,4.0,5200.0,,2010.0,3699000,1,73
+"8-W-Monroe-St,-Unit-P94,-Chicago,-IL-60603",Chicago,Land,,,,96.0,1913.0,28000,0,938
+"8-W-Monroe-St,-Unit-P103,-Chicago,-IL-60603",Chicago,Land,,,,96.0,1913.0,28000,0,938
+"235-W-Van-Buren-St,-Unit-P388T,-Chicago,-IL-60607",Chicago,Land,,,,960.0,2009.0,29000,0,281
+"235-W-Van-Buren-St,-Unit-P130,-Chicago,-IL-60607",Chicago,Land,,,,,2009.0,25000,0,106
+"235-W-Van-Buren-St,-Unit-P446T,-Chicago,-IL-60607",Chicago,Land,,,,296.0,2009.0,32000,0,247
+"235-W-Van-Buren-St,-Unit-P389T,-Chicago,-IL-60607",Chicago,Land,,,,960.0,2009.0,34000,0,281
+"235-W-Van-Buren-St,-Unit-P56,-Chicago,-IL-60607",Chicago,Land,,,,140.0,2009.0,35000,0,144
+"235-W-Van-Buren-St,-Unit-P272T,-Chicago,-IL-60607",Chicago,Land,,,,128.0,,30900,1,3
+"8-W-Monroe-St,-Unit-P102,-Chicago,-IL-60603",Chicago,Land,,,,96.0,,15000,1,56
+"235-W-Van-Buren-St,-Unit-P564,-Chicago,-IL-60607",Chicago,Land,,,,,2009.0,17000,1,490
+"235-W-Van-Buren-St,-Unit-P192,-Chicago,-IL-60607",Chicago,Land,,,,,2009.0,25000,1,17
+"235-W-Van-Buren-St,-Unit-P505,-Chicago,-IL-60607",Chicago,Land,,,,1215.0,2009.0,36990,1,112
+"235-W-Van-Buren-St,-Unit-P400,-Chicago,-IL-60607",Chicago,Land,,,,112.0,2009.0,25000,1,83
+"60-E-Monroe-St,-Unit-9-40,-Chicago,-IL-60603",Chicago,Land,,,,129.0,2009.0,45000,1,74
+"60-E-Monroe-St,-Unit-M1226,-Chicago,-IL-60603",Chicago,Land,,,,129.0,2009.0,35000,0,197
+"60-E-Monroe-St,-Unit-12-35,-Chicago,-IL-60603",Chicago,Land,,,,129.0,2009.0,40000,0,141
+"235-W-Van-Buren-St,-Unit-P87,-Chicago,-IL-60607",Chicago,Land,,,,96.0,2009.0,24000,1,6
+"235-W-Van-Buren-St,-Unit-P401,-Chicago,-IL-60607",Chicago,Land,,,,160.0,2009.0,30000,1,15
+"235-W-Van-Buren-St,-Unit-P304,-Chicago,-IL-60607",Chicago,Land,,,,,2009.0,23900,1,31
+"235-W-Van-Buren-St,-Unit-332,-Chicago,-IL-60607",Chicago,Land,,,,96.0,2009.0,23000,1,45
+"60-E-Monroe-St,-Unit-11-41,-Chicago,-IL-60603",Chicago,Land,,,,129.0,2009.0,37000,1,60
+"60-E-Monroe-St,-Unit-12-46,-Chicago,-IL-60603",Chicago,Land,,,,128.0,,40000,1,53
+"60-E-Monroe-St,-Unit-5-24,-Chicago,-IL-60603",Chicago,Land,,,,84.0,2009.0,40000,1,31
+"431-S-Dearborn-St,-Apt-1402,-Chicago,-IL-60605",Chicago,Condo,2.0,3.0,1600.0,,1891.0,335600,1,46
+"65-E-Monroe-St,-Unit-4114,-Chicago,-IL-60603",Chicago,Condo,2.5,3.0,2050.0,,2013.0,1275000,0,37
+"1118-13th-Ave,-Seattle,-WA-98122",Seattle,Townhouse,2.0,2.0,1134.0,550.0,2025.0,799950,0,390
+"930-15th-Ave,-Seattle,-WA-98122",Seattle,Townhouse,2.5,2.0,1834.0,1209.0,2017.0,1190000,1,45
+"119-15th-Ave-Unit-B,-Seattle,-WA-98122",Seattle,Townhouse,1.0,2.0,1380.0,648.0,2018.0,725000,0,15
+"1105-14th-Ave-Unit-C,-Seattle,-WA-98122",Seattle,Townhouse,1.0,2.0,1278.0,786.0,2021.0,874999,0,195
+"917-14th-Ave-Unit-B,-Seattle,-WA-98122",Seattle,Townhouse,2.0,3.0,1556.0,991.0,2016.0,959000,1,99
+"1124-B-13th-Ave,-Seattle,-WA-98122",Seattle,Townhouse,2.0,3.0,1599.0,1086.0,2025.0,949950,0,154
+"1920-4th-Ave,-Unit-1802,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1607.0,,2010.0,1649888,0,97
+"1920-4th-Ave,-Unit-1208,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1607.0,,2010.0,1450000,0,96
+"1920-4th-Ave,-Unit-911,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1607.0,,2009.0,965000,1,19
+"1301-Spring-St,-Apt-15D,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,1330.0,,1982.0,998000,0,97
+"1521-2nd-Ave,-Apt-2202,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1729.0,,2008.0,1750000,0,6
+"1521-2nd-Ave,-Apt-1602,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1729.0,,2008.0,1834500,0,22
+"1500-4th-Ave,-Apt-703,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1832.0,,1909.0,729900,0,34
+"1301-Spring-St,-Apt-22I,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,1790.0,,1982.0,1298000,0,40
+"2319-1st-Ave,-Apt-408,-Seattle,-WA-98121",Seattle,Condo,2.0,2.0,1741.0,,2000.0,1450000,0,151
+"2324-1st-Ave,-Apt-202,-Seattle,-WA-98121",Seattle,Condo,2.0,2.0,1272.0,,1908.0,895000,0,84
+"1120-Spring-St,-Apt-1602,-Seattle,-WA-98104",Seattle,Condo,1.5,2.0,1526.0,,1982.0,997500,1,84
+"450-S-Main-St,-Unit-1701,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,1156.0,,2021.0,995000,0,114
+"1740-Melrose-Ave,-Unit-601,-Seattle,-WA-98122",Seattle,Condo,2.0,2.0,1205.0,,1963.0,589000,0,103
+"615-E-Pike-St,-Apt-302,-Seattle,-WA-98122",Seattle,Condo,1.5,2.0,1564.0,8950.0,1999.0,935000,0,126
+"583-Battery-St,-Unit-2503N,-Seattle,-WA-98121",Seattle,Condo,2.0,2.0,1156.0,,2015.0,1150000,1,2
+"1808-Minor-Ave,-Unit-3105,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,,,2020.0,1050000,0,42
+"121-Stewart-St,-Apt-2807,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1059.0,,2021.0,1465000,0,68
+"1425-Western-Ave,-Unit-T108,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1045.0,,1982.0,875000,0,11
+"737-Olive-Way,-Unit-3005-6,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,2158.0,,2009.0,1990000,1,20
+"1107-1st-Ave,-Apt-1404,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1380.0,,1983.0,895000,1,183
+"1920-4th-Ave,-Unit-1208,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1607.0,,2010.0,1450000,0,96
+"1920-4th-Ave,-Unit-1802,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1607.0,,2010.0,1649888,0,97
+"1920-4th-Ave,-Unit-911,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1607.0,,2009.0,965000,1,19
+"1301-Spring-St,-Apt-15D,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,1330.0,,1982.0,998000,0,97
+"1521-2nd-Ave,-Apt-1602,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1729.0,,2008.0,1834500,0,22
+"1521-2nd-Ave,-Apt-2202,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1729.0,,2008.0,1750000,0,6
+"98-Union-St,-Apt-1109,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1263.0,,1985.0,850000,1,74
+"1500-4th-Ave,-Apt-703,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1832.0,,1909.0,729900,0,34
+"1301-Spring-St,-Apt-22I,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,1790.0,,1982.0,1298000,0,40
+"1321-Seneca-St,-Apt-105,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1233.0,,2016.0,757000,1,226
+"1000-1st-Ave,-Unit-1601,-Seattle,-WA-98104",Seattle,Condo,2.5,2.0,1562.0,4819.0,2006.0,1698000,1,181
+"1120-Spring-St,-Apt-1602,-Seattle,-WA-98104",Seattle,Condo,1.5,2.0,1526.0,,1982.0,997500,1,84
+"450-S-Main-St,-Unit-1701,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,1156.0,,2021.0,995000,0,114
+"2125-1st-Ave,-Apt-2303,-Seattle,-WA-98121",Seattle,Condo,2.0,2.0,1208.0,,1981.0,1200000,1,56
+"615-E-Pike-St,-Apt-302,-Seattle,-WA-98122",Seattle,Condo,1.5,2.0,1564.0,8950.0,1999.0,935000,0,126
+"1808-Minor-Ave,-Unit-3105,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,,,2020.0,1050000,0,42
+"1107-1st-Ave,-Apt-1405,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1014.0,13260.0,1983.0,800000,1,263
+"121-Stewart-St,-Apt-2807,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1059.0,,2021.0,1465000,0,68
+"1425-Western-Ave,-Unit-T108,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1045.0,,1982.0,875000,0,11
+"737-Olive-Way,-Unit-3005-6,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,2158.0,,2009.0,1990000,1,20
+"1300-University-St,-Apt-10C,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1008.0,,1980.0,439950,0,35
+"2125-1st-Ave,-Apt-2701,-Seattle,-WA-98121",Seattle,Condo,1.5,2.0,1684.0,,1981.0,1750000,0,48
+"88-Virginia-St,-Apt-23,-Seattle,-WA-98101",Seattle,Condo,2.5,2.0,1294.0,,1982.0,950000,1,3
+"412-11th-Ave,-Apt-501,-Seattle,-WA-98122",Seattle,Condo,2.0,2.0,988.0,21702.0,2002.0,499000,0,86
+"1017-Minor-Ave,-Apt-1402,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,1460.0,15368.0,1930.0,880000,1,171
+"737-Olive-Way,-Apt-2700,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1534.0,,2009.0,1550000,1,29
+"1107-1st-Ave,-Apt-1404,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1380.0,,1983.0,895000,1,183
+"1920-4th-Ave,-Unit-1802,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1607.0,,2010.0,1649888,0,97
+"1920-4th-Ave,-Unit-1208,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1607.0,,2010.0,1450000,0,96
+"1920-4th-Ave,-Unit-911,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1607.0,,2009.0,965000,1,19
+"1920-4th-Ave,-Unit-2308,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1607.0,,2009.0,1300000,1,192
+"1920-4th-Ave,-Unit-408,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1607.0,,2010.0,935000,1,139
+"1301-Spring-St,-Apt-15D,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,1330.0,,1982.0,998000,0,97
+"1521-2nd-Ave,-Apt-2202,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1729.0,,2008.0,1750000,0,6
+"1521-2nd-Ave,-Apt-1602,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1729.0,,2008.0,1834500,0,22
+"98-Union-St,-Apt-1109,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1263.0,,1985.0,850000,1,74
+"1500-4th-Ave,-Apt-703,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1832.0,,1909.0,729900,0,34
+"1301-Spring-St,-Apt-22I,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,1790.0,,1982.0,1298000,0,40
+"1321-Seneca-St,-Apt-105,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1233.0,,2016.0,757000,1,226
+"1000-1st-Ave,-Unit-1601,-Seattle,-WA-98104",Seattle,Condo,2.5,2.0,1562.0,4819.0,2006.0,1698000,1,181
+"1120-Spring-St,-Apt-1602,-Seattle,-WA-98104",Seattle,Condo,1.5,2.0,1526.0,,1982.0,997500,1,84
+"1120-Spring-St,-Apt-1604,-Seattle,-WA-98104",Seattle,Condo,1.5,2.0,1526.0,,1982.0,850000,1,150
+"450-S-Main-St,-Unit-1701,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,1156.0,,2021.0,995000,0,114
+"88-Virginia-St,-Apt-74,-Seattle,-WA-98101",Seattle,Condo,2.5,2.0,1425.0,,1982.0,1045000,1,83
+"1120-8th-Ave,-Apt-2004,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1050.0,,1970.0,499000,1,55
+"1107-1st-Ave,-Apt-1405,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1014.0,13260.0,1983.0,800000,1,263
+"121-Stewart-St,-Apt-2807,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1059.0,,2021.0,1465000,0,68
+"1425-Western-Ave,-Unit-T108,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1045.0,,1982.0,875000,0,11
+"737-Olive-Way,-Unit-3005-6,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,2158.0,,2009.0,1990000,1,20
+"1017-Minor-Ave,-Apt-1402,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,1460.0,15368.0,1930.0,880000,1,171
+"1107-1st-Ave,-Apt-1404,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1380.0,,1983.0,895000,1,183
+"1000-Union-St,-Apt-106,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1359.0,,1965.0,780000,1,19
+"98-Union-St,-Apt-1109,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1263.0,,1985.0,850000,1,74
+"1500-4th-Ave,-Apt-703,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1832.0,,1909.0,729900,0,34
+"1000-1st-Ave,-Unit-1601,-Seattle,-WA-98104",Seattle,Condo,2.5,2.0,1562.0,4819.0,2006.0,1698000,1,181
+"121-Stewart-St,-Apt-2401,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1200.0,8394.0,2020.0,1399000,1,20
+"1120-Spring-St,-Apt-1602,-Seattle,-WA-98104",Seattle,Condo,1.5,2.0,1526.0,,1982.0,997500,1,84
+"1120-Spring-St,-Apt-1604,-Seattle,-WA-98104",Seattle,Condo,1.5,2.0,1526.0,,1982.0,850000,1,150
+"450-S-Main-St,-Unit-1701,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,1156.0,,2021.0,995000,0,114
+"1500-4th-Ave,-Apt-903,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1960.0,,1909.0,780000,1,93
+"1120-8th-Ave,-Apt-2004,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1050.0,,1970.0,499000,1,55
+"1120-Spring-St,-Apt-903,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,1065.0,,1982.0,750000,1,6
+"1107-1st-Ave,-Apt-1405,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1014.0,13260.0,1983.0,800000,1,263
+"1425-Western-Ave,-Unit-T108,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1045.0,,1982.0,875000,0,11
+"1107-1st-Ave,-Apt-1205,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,1014.0,,1983.0,789000,1,35
+"98-Union-St,-Apt-301,-Seattle,-WA-98101",Seattle,Condo,1.5,2.0,1293.0,17751.0,1985.0,775000,1,34
+"108-5th-Ave-S,-Unit-301,-Seattle,-WA-98104",Seattle,Condo,2.0,2.0,927.0,,2001.0,474000,1,153
+"1119-1st-Ave,-Apt-315,-Seattle,-WA-98101",Seattle,Condo,1.5,2.0,1198.0,,1902.0,688000,1,24
+"1221-Minor-Ave,-Apt-110,-Seattle,-WA-98101",Seattle,Condo,2.0,2.0,925.0,25918.0,1960.0,475000,1,60
+"1017-Minor-Ave,-Apt-1403,-Seattle,-WA-98104",Seattle,Condo,1.0,2.0,1541.0,,1930.0,1085000,1,69
+"1000-Union-St,-Apt-A,-Seattle,-WA-98101",Seattle,Condo,1.0,2.0,1432.0,,1965.0,999900,1,61
+"1400-Hubbell-Pl,-Apt-1510,-Seattle,-WA-98101",Seattle,Condo,1.0,2.0,1414.0,,1957.0,910000,0,20
+"1000-Union-St,-Apt-B,-Seattle,-WA-98101",Seattle,Condo,1.0,2.0,1325.0,14431.0,1965.0,899000,1,54
+"99-Union-St,-Unit-1104,-Seattle,-WA-98101",Seattle,Condo,2.5,2.0,2224.0,,2008.0,2850000,1,16
